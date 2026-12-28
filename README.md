@@ -1,16 +1,12 @@
-<!--
-  Profile README for: https://github.com/sarlakmohammad
-  Create a PUBLIC repository named exactly: sarlakmohammad
-  Then place this file at the repository root as README.md.
--->
+<div align="center">
 
-<p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0F766E,100:22D3EE&height=220&section=header&text=Mohammad%20Sarlak&fontSize=48&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=Computer%20Engineering%20%7C%20Python%20%26%20AI&descAlignY=58&descSize=17"
-    alt="Mohammad Sarlak — Computer Engineering | Python and AI"
-    width="100%"
-  />
-</p>
+# Mohammad Sarlak
+
+### Computer Engineering Student | Python Developer | AI Enthusiast
+
+**Interested in building practical software and AI-powered applications.**
+
+</div>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sarlakmohammad/">
@@ -100,16 +96,12 @@
 ## GitHub Overview
 
 <p align="center">
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api?username=sarlakmohammad&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github"
-    alt="Mohammad's GitHub statistics"
-  />
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=sarlakmohammad&layout=compact&hide_border=true&theme=tokyonight"
-    alt="Most used languages"
-  />
+  <a href="https://github.com/sarlakmohammad?tab=repositories">
+    <img src="https://img.shields.io/badge/View-Public%20Repositories-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="View public repositories" />
+  </a>
+  <a href="https://github.com/sarlakmohammad?tab=stars">
+    <img src="https://img.shields.io/badge/Explore-Starred%20Projects-1D4ED8?style=for-the-badge&logo=github&logoColor=white" alt="Explore starred projects" />
+  </a>
 </p>
 
 ---
