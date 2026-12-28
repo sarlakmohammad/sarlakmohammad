@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36931515/README.md)
 <!--
   Profile README for: https://github.com/sarlakmohammad
   Create a PUBLIC repository named exactly: sarlakmohammad
@@ -94,15 +93,6 @@
         <img src="https://img.shields.io/badge/Desktop%20Application-0F766E?style=flat-square" alt="Desktop application" />
       </p>
       <a href="https://github.com/sarlakmohammad/accounting-app">View repository →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📈 Statistics with Python</h3>
-      <p>A collection of Python code and exercises created for a university statistics course.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/Statistics-0F766E?style=flat-square" alt="Statistics" />
-      </p>
-      <a href="https://github.com/sarlakmohammad/statistics-with-python">View repository →</a>
     </td>
   </tr>
 </table>
