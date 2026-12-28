@@ -99,9 +99,6 @@
   <a href="https://github.com/sarlakmohammad?tab=repositories">
     <img src="https://img.shields.io/badge/View-Public%20Repositories-0F766E?style=for-the-badge&logo=github&logoColor=white" alt="View public repositories" />
   </a>
-  <a href="https://github.com/sarlakmohammad?tab=stars">
-    <img src="https://img.shields.io/badge/Explore-Starred%20Projects-1D4ED8?style=for-the-badge&logo=github&logoColor=white" alt="Explore starred projects" />
-  </a>
 </p>
 
 ---
